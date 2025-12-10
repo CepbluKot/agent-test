@@ -1,0 +1,42 @@
+# Byte-code files
+*.pyc
+__pycache__/
+*.pyd
+*.so
+
+# Virtual environment
+.venv/
+venv/
+env/
+/bin/
+/include/
+/lib/
+/share/
+/local/
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# Test files
+.coverage
+.pytest_cache/
+
+# Logs
+*.log
+*.log.*
+
+# Database files
+*.sqlite3
+*.db
+
+# Other temporary files
+*.bak
+*.tmp
